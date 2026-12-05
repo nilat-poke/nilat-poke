@@ -1,7 +1,7 @@
 ## Hey there!👋
 
 
-**I'm Nilatpal,**a programmer.
+**I'm Nilatpal,** a programmer.
 
 - 🔭 learning to code.
 - 🌱 Connecting with others and finding my community.
