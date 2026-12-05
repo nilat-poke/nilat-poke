@@ -2,7 +2,6 @@
 
 
 **I'm Nilatpal,** programmer.
-Here are some ideas to get you started:
 
 - 🔭 learning to code.
 - 🌱 networking finding a community.
