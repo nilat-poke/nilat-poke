@@ -8,7 +8,7 @@ BCA student and developer exploring systems programming, Python, and AI tooling.
 
 **Stack**
 
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,py,rust,docker,git,github,vercel&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,rust,git,github,vercel&theme=dark)](https://skillicons.dev)
 
 **Connect**
 - Open to collaborating on student projects, hackathons, and open-source tools.
