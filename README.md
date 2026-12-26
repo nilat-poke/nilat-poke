@@ -1,6 +1,6 @@
 ### Hey, I'm Nilatpal 👋
 
-BCA student and developer exploring systems programming, Python, and AI tooling. I like building practical tools, jumping into hackathons, and contributing to open source.
+BCA student and developer exploring systems programming, and AI tooling. I like building practical tools, jumping into hackathons, and contributing to open source.
 
 **Currently working on**
 - [`windows_vision`](https://github.com/nilat-poke/windows_vision) — *(add a sharp 1-line description of what it does)*
