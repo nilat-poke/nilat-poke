@@ -11,4 +11,4 @@ BCA student and developer exploring systems programming, and AI tooling. I like 
 
 **Connect**
 - Open to collaborating on student projects, hackathons, and open-source tools.
-- Reach me via [instagram](#) · [Portfolio](#) · [Email](nilatpalboro0gmail.com)
+- Reach me via [Email](nilatpalboro0gmail.com)
