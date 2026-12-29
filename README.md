@@ -3,7 +3,7 @@
 BCA student and developer exploring systems programming, and AI tooling. I like building practical tools, jumping into hackathons, and contributing to open source.
 
 **Currently working on**
-- [`windows_vision`](https://github.com/nilat-poke/windows_vision) —  Read-only MCP server that lets AI assistants inspect Windows screens, open windows, File Explorer, and UI controls on demand.
+- [`nushell`](https://github.com/nilat-poke/nushell) — Exploring and contributing to a modern, cross-platform shell built around structured data and pipelines.
 
 **Stack**
 
